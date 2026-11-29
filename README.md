@@ -14,15 +14,15 @@ x install syswatch
 
 ## Code insight
 
-Total: **22,334** lines of code across **62** files in the top 5 languages.
+Total: **22,410** lines of code across **62** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 22,011 | 1,420 | 1,824 | 50 |
+| Rust | 22,086 | 1,431 | 1,830 | 50 |
 | Sh | 186 | 111 | 38 | 4 |
-| Toml | 75 | 59 | 14 | 2 |
+| Toml | 76 | 61 | 14 | 2 |
 | Nix | 62 | 18 | 9 | 2 |
-| Markdown | 0 | 483 | 209 | 4 |
+| Markdown | 0 | 498 | 214 | 4 |
 
 ## Source
 
@@ -32,41 +32,41 @@ Total: **22,334** lines of code across **62** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.14.5` (2026-11-03)
-- **Last commit**: 2026-11-03
+- **Latest**: `v0.14.6` (2026-11-29)
+- **Last commit**: 2026-11-29
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 946 · **Forks**: 45 · **Open issues**: 16 · **Contributors**: 6
+- **Stars**: 947 · **Forks**: 45 · **Open issues**: 16 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 29 · **Open PRs**: 3 · **Closed issues**: 15 · **Open issues**: 1 · **Commits**: 111
+- **Releases**: 35 · **Merged PRs**: 38 · **Open PRs**: 0 · **Closed issues**: 16 · **Open issues**: 0 · **Commits**: 121
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 8 | 3 | 0 | 1 | 9 |
-| last60d | 2026-09-29 | 3 | 9 | 3 | 1 | 1 | 13 |
-| 90d | 2026-08-30 | 9 | 18 | 3 | 2 | 1 | 29 |
-| last180d | 2026-06-01 | 19 | 25 | 3 | 13 | 1 | 65 |
-| 360d | 2025-12-03 | 34 | 29 | 3 | 15 | 1 | 106 |
-| last720d | 2024-12-08 | 34 | 29 | 3 | 15 | 1 | 111 |
+| 30d | 2026-10-30 | 2 | 17 | 0 | 1 | 0 | 0 |
+| last60d | 2026-09-30 | 4 | 18 | 0 | 2 | 0 | 0 |
+| 90d | 2026-08-31 | 10 | 27 | 0 | 3 | 0 | 0 |
+| last180d | 2026-06-02 | 20 | 33 | 0 | 14 | 0 | 0 |
+| 360d | 2025-12-04 | 35 | 38 | 0 | 16 | 0 | 0 |
+| last720d | 2024-12-09 | 35 | 38 | 0 | 16 | 0 | 121 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [SHA256SUMS](https://github.com/matthart1983/syswatch/releases/download/v0.14.5/SHA256SUMS) | 690 B | `other` |
-| [syswatch-linux-aarch64-static.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.5/syswatch-linux-aarch64-static.tar.gz) | 1.4 MiB | `native/linux/arm64` |
-| [syswatch-linux-aarch64.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.5/syswatch-linux-aarch64.tar.gz) | 1.4 MiB | `native/linux/arm64` |
-| [syswatch-linux-armv5te-static.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.5/syswatch-linux-armv5te-static.tar.gz) | 1.6 MiB | `native/linux/arm` |
-| [syswatch-linux-x86_64-static.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.5/syswatch-linux-x86_64-static.tar.gz) | 1.5 MiB | `native/linux/x64` |
-| [syswatch-linux-x86_64.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.5/syswatch-linux-x86_64.tar.gz) | 1.5 MiB | `native/linux/x64` |
-| [syswatch-macos-aarch64.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.5/syswatch-macos-aarch64.tar.gz) | 1.3 MiB | `native/darwin/arm64` |
-| [syswatch-macos-x86_64.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.5/syswatch-macos-x86_64.tar.gz) | 1.5 MiB | `native/darwin/x64` |
+| [SHA256SUMS](https://github.com/matthart1983/syswatch/releases/download/v0.14.6/SHA256SUMS) | 690 B | `other` |
+| [syswatch-linux-aarch64-static.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.6/syswatch-linux-aarch64-static.tar.gz) | 1.4 MiB | `native/linux/arm64` |
+| [syswatch-linux-aarch64.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.6/syswatch-linux-aarch64.tar.gz) | 1.5 MiB | `native/linux/arm64` |
+| [syswatch-linux-armv5te-static.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.6/syswatch-linux-armv5te-static.tar.gz) | 1.6 MiB | `native/linux/arm` |
+| [syswatch-linux-x86_64-static.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.6/syswatch-linux-x86_64-static.tar.gz) | 1.5 MiB | `native/linux/x64` |
+| [syswatch-linux-x86_64.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.6/syswatch-linux-x86_64.tar.gz) | 1.5 MiB | `native/linux/x64` |
+| [syswatch-macos-aarch64.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.6/syswatch-macos-aarch64.tar.gz) | 1.3 MiB | `native/darwin/arm64` |
+| [syswatch-macos-x86_64.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.6/syswatch-macos-x86_64.tar.gz) | 1.5 MiB | `native/darwin/x64` |
 
 ## Improve this data
 
@@ -77,4 +77,4 @@ Install metadata for syswatch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:56:27Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:15:05Z._
