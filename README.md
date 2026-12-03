@@ -14,15 +14,15 @@ x install syswatch
 
 ## Code insight
 
-Total: **22,410** lines of code across **62** files in the top 5 languages.
+Total: **23,111** lines of code across **62** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 22,086 | 1,431 | 1,830 | 50 |
+| Rust | 22,787 | 1,515 | 1,912 | 50 |
 | Sh | 186 | 111 | 38 | 4 |
 | Toml | 76 | 61 | 14 | 2 |
 | Nix | 62 | 18 | 9 | 2 |
-| Markdown | 0 | 498 | 214 | 4 |
+| Markdown | 0 | 519 | 219 | 4 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **22,410** lines of code across **62** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.14.6` (2026-11-29)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-02
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 948 · **Forks**: 46 · **Open issues**: 16 · **Contributors**: 7
+- **Stars**: 950 · **Forks**: 46 · **Open issues**: 16 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 38 · **Open PRs**: 4 · **Closed issues**: 16 · **Open issues**: 0 · **Commits**: 121
+- **Releases**: 35 · **Merged PRs**: 43 · **Open PRs**: 1 · **Closed issues**: 16 · **Open issues**: 0 · **Commits**: 126
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 17 | 4 | 1 | 0 | 10 |
-| last60d | 2026-10-02 | 4 | 18 | 4 | 2 | 0 | 23 |
-| 90d | 2026-09-02 | 10 | 27 | 4 | 3 | 0 | 39 |
-| last180d | 2026-06-04 | 19 | 33 | 4 | 14 | 0 | 73 |
-| 360d | 2025-12-06 | 35 | 38 | 4 | 16 | 0 | 116 |
-| last720d | 2024-12-11 | 35 | 38 | 4 | 16 | 0 | 121 |
+| 30d | 2026-11-03 | 2 | 14 | 1 | 1 | 0 | 15 |
+| last60d | 2026-10-04 | 4 | 23 | 1 | 2 | 0 | 28 |
+| 90d | 2026-09-04 | 10 | 32 | 1 | 3 | 0 | 44 |
+| last180d | 2026-06-06 | 19 | 38 | 1 | 14 | 0 | 78 |
+| 360d | 2025-12-08 | 35 | 43 | 1 | 16 | 0 | 121 |
+| last720d | 2024-12-13 | 35 | 43 | 1 | 16 | 0 | 126 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for syswatch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:01:29Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:20:02Z._
