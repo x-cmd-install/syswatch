@@ -38,22 +38,22 @@ Total: **25,681** lines of code across **65** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 953 · **Forks**: 46 · **Open issues**: 17 · **Contributors**: 8
+- **Stars**: 954 · **Forks**: 46 · **Open issues**: 17 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 45 · **Open PRs**: 0 · **Closed issues**: 16 · **Open issues**: 1 · **Commits**: 129
+- **Releases**: 36 · **Merged PRs**: 45 · **Open PRs**: 2 · **Closed issues**: 16 · **Open issues**: 1 · **Commits**: 129
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 16 | 0 | 1 | 1 | 18 |
-| last60d | 2026-10-09 | 5 | 25 | 0 | 1 | 1 | 30 |
-| 90d | 2026-09-09 | 11 | 34 | 0 | 3 | 1 | 34 |
-| last180d | 2026-06-11 | 19 | 40 | 0 | 9 | 1 | 74 |
-| 360d | 2025-12-13 | 36 | 45 | 0 | 16 | 1 | 124 |
-| last720d | 2024-12-18 | 36 | 45 | 0 | 16 | 1 | 129 |
+| 30d | 2026-11-09 | 2 | 16 | 2 | 1 | 1 | 18 |
+| last60d | 2026-10-10 | 5 | 25 | 2 | 1 | 1 | 30 |
+| 90d | 2026-09-10 | 11 | 33 | 2 | 3 | 1 | 34 |
+| last180d | 2026-06-12 | 19 | 40 | 2 | 7 | 1 | 74 |
+| 360d | 2025-12-14 | 36 | 45 | 2 | 16 | 1 | 124 |
+| last720d | 2024-12-19 | 36 | 45 | 2 | 16 | 1 | 129 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for syswatch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:15:04Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:45:34Z._
