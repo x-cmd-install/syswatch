@@ -38,7 +38,7 @@ Total: **25,681** lines of code across **65** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 956 · **Forks**: 46 · **Open issues**: 17 · **Contributors**: 8
+- **Stars**: 958 · **Forks**: 46 · **Open issues**: 17 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **25,681** lines of code across **65** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 16 | 2 | 1 | 1 | 18 |
-| last60d | 2026-10-13 | 4 | 24 | 2 | 1 | 1 | 30 |
-| 90d | 2026-09-13 | 6 | 25 | 2 | 3 | 1 | 34 |
-| last180d | 2026-06-15 | 18 | 38 | 2 | 7 | 1 | 74 |
-| 360d | 2025-12-17 | 36 | 45 | 2 | 16 | 1 | 124 |
-| last720d | 2024-12-22 | 36 | 45 | 2 | 16 | 1 | 129 |
+| 30d | 2026-11-13 | 2 | 16 | 2 | 1 | 1 | 18 |
+| last60d | 2026-10-14 | 4 | 24 | 2 | 1 | 1 | 28 |
+| 90d | 2026-09-14 | 6 | 25 | 2 | 3 | 1 | 32 |
+| last180d | 2026-06-16 | 18 | 38 | 2 | 7 | 1 | 74 |
+| 360d | 2025-12-18 | 36 | 45 | 2 | 16 | 1 | 124 |
+| last720d | 2024-12-23 | 36 | 45 | 2 | 16 | 1 | 129 |
 
 ## Release assets
 
@@ -68,6 +68,15 @@ Total: **25,681** lines of code across **65** files in the top 5 languages.
 | [syswatch-macos-aarch64.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.7/syswatch-macos-aarch64.tar.gz) | 1.4 MiB | `native/darwin/arm64` |
 | [syswatch-macos-x86_64.tar.gz](https://github.com/matthart1983/syswatch/releases/download/v0.14.7/syswatch-macos-x86_64.tar.gz) | 1.6 MiB | `native/darwin/x64` |
 
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/syswatch). **4** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `0.14.7` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for syswatch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `syswatch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +86,4 @@ Install metadata for syswatch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:49:54Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:15:33Z._
