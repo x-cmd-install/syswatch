@@ -1,13 +1,6 @@
 - repo: homebrew
   srcname: syswatch
   visiblename: syswatch
-  version: 0.14.7
-  origversion: null
-  status: newest
-  summary: Cross-platform system diagnostics TUI
-- repo: homebrew
-  srcname: syswatch
-  visiblename: syswatch
   version: HEAD
   origversion: null
   status: rolling
@@ -28,14 +21,21 @@
   srcname: syswatch-bin
   binname: syswatch-bin
   visiblename: syswatch-bin
-  version: 0.14.6
-  origversion: 0.14.6-1
-  status: outdated
+  version: 0.14.7
+  origversion: 0.14.7-1
+  status: newest
   summary: Single-host system diagnostics TUI
   maintainers:
     - kemelzaidan@aur
   licenses:
     - MIT
+- repo: homebrew
+  srcname: syswatch
+  visiblename: syswatch
+  version: 0.14.7
+  origversion: null
+  status: newest
+  summary: Cross-platform system diagnostics TUI
 - repo: nix_stable_26_11
   srcname: syswatch
   visiblename: syswatch
@@ -51,9 +51,9 @@
 - repo: nix_unstable
   srcname: syswatch
   visiblename: syswatch
-  version: 0.14.6
+  version: 0.14.7
   origversion: null
-  status: outdated
+  status: newest
   summary: Single-host system diagnostics TUI tool
   maintainers:
     - mail@fabian-affolter.ch
