@@ -38,7 +38,7 @@ Total: **28,736** lines of code across **72** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 976 · **Forks**: 47 · **Open issues**: 17 · **Contributors**: 8
+- **Stars**: 976 · **Forks**: 48 · **Open issues**: 17 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **28,736** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 4 | 18 | 0 | 2 | 0 | 24 |
-| last60d | 2026-10-27 | 5 | 28 | 0 | 2 | 0 | 33 |
-| 90d | 2026-09-27 | 7 | 29 | 0 | 3 | 0 | 37 |
-| last180d | 2026-06-29 | 20 | 42 | 0 | 8 | 0 | 80 |
-| 360d | 2025-12-31 | 38 | 49 | 0 | 17 | 0 | 130 |
-| last720d | 2025-01-05 | 38 | 49 | 0 | 17 | 0 | 135 |
+| 30d | 2026-11-27 | 4 | 18 | 0 | 1 | 0 | 9 |
+| last60d | 2026-10-28 | 5 | 28 | 0 | 2 | 0 | 24 |
+| 90d | 2026-09-28 | 7 | 29 | 0 | 3 | 0 | 37 |
+| last180d | 2026-06-30 | 20 | 42 | 0 | 8 | 0 | 79 |
+| 360d | 2026-01-01 | 38 | 49 | 0 | 17 | 0 | 130 |
+| last720d | 2025-01-06 | 38 | 49 | 0 | 17 | 0 | 135 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for syswatch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:05:57Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:53:18Z._
