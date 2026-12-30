@@ -1,16 +1,9 @@
-- repo: homebrew
-  srcname: syswatch
-  visiblename: syswatch
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Cross-platform system diagnostics TUI
 - repo: aur
   srcname: syswatch
   binname: syswatch
   visiblename: syswatch
-  version: 0.14.7
-  origversion: 0.14.7-1
+  version: 0.15.0
+  origversion: 0.15.0-1
   status: newest
   summary: Single-host, read-only system diagnostics TUI — twelve tabs covering CPU, memory, disks, processes, GPU, power, services, network, plus a Timeline scrubber and an Insights anomaly engine
   maintainers:
@@ -21,8 +14,8 @@
   srcname: syswatch-bin
   binname: syswatch-bin
   visiblename: syswatch-bin
-  version: 0.14.7
-  origversion: 0.14.7-1
+  version: 0.15.0
+  origversion: 0.15.0-1
   status: newest
   summary: Single-host system diagnostics TUI
   maintainers:
@@ -32,9 +25,16 @@
 - repo: homebrew
   srcname: syswatch
   visiblename: syswatch
-  version: 0.14.7
+  version: 0.15.0
   origversion: null
   status: newest
+  summary: Cross-platform system diagnostics TUI
+- repo: homebrew
+  srcname: syswatch
+  visiblename: syswatch
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Cross-platform system diagnostics TUI
 - repo: nix_stable_26_11
   srcname: syswatch
@@ -51,7 +51,7 @@
 - repo: nix_unstable
   srcname: syswatch
   visiblename: syswatch
-  version: 0.14.7
+  version: 0.15.0
   origversion: null
   status: newest
   summary: Single-host system diagnostics TUI tool
@@ -78,3 +78,15 @@
     - MIT
   categories:
     - Development/Rust
+- repo: vaur
+  srcname: syswatch-bin
+  binname: syswatch-bin
+  visiblename: syswatch-bin
+  version: 0.15.0
+  origversion: 0.15.0-1
+  status: newest
+  summary: Single-host system diagnostics TUI
+  maintainers:
+    - kemelzaidan@aur
+  licenses:
+    - MIT
