@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1840428,
       "digest": "sha256:045d023f8cd7659e9cc13f1fade77cc4c2e05c873676237bf2bf739d30ee9670",
-      "download_count": 84,
+      "download_count": 88,
       "created_at": "2026-12-25T02:44:29Z",
       "updated_at": "2026-12-25T02:44:29Z",
       "browser_download_url": "https://github.com/matthart1983/syswatch/releases/download/v0.15.0/syswatch-linux-x86_64-static.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1860726,
       "digest": "sha256:1f5a292bc564b9b0f7cab31ee32eafd979a2e318e7bb0b9771d228729b80cd2a",
-      "download_count": 39,
+      "download_count": 40,
       "created_at": "2026-12-25T02:44:29Z",
       "updated_at": "2026-12-25T02:44:29Z",
       "browser_download_url": "https://github.com/matthart1983/syswatch/releases/download/v0.15.0/syswatch-linux-x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1643866,
       "digest": "sha256:3a90dff7e0f11b838e4860323c24b3d0baeda1478fa5bea4a86343f26f2050f5",
-      "download_count": 69,
+      "download_count": 71,
       "created_at": "2026-12-25T02:44:29Z",
       "updated_at": "2026-12-25T02:44:29Z",
       "browser_download_url": "https://github.com/matthart1983/syswatch/releases/download/v0.15.0/syswatch-macos-aarch64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1822073,
       "digest": "sha256:3babcb40bfc4fd3b005a179bf8347d2f2a9a5ad9d51ffbf1e2e4dabfc38dfbd6",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-25T02:44:29Z",
       "updated_at": "2026-12-25T02:44:29Z",
       "browser_download_url": "https://github.com/matthart1983/syswatch/releases/download/v0.15.0/syswatch-macos-x86_64.tar.gz"
