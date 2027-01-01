@@ -48,12 +48,12 @@ Total: **28,736** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 5 | 3 | 1 | 0 | 9 |
-| last60d | 2026-11-01 | 5 | 28 | 3 | 2 | 0 | 24 |
-| 90d | 2026-10-02 | 7 | 29 | 3 | 3 | 0 | 37 |
-| last180d | 2026-07-04 | 20 | 42 | 3 | 8 | 0 | 79 |
-| 360d | 2026-01-05 | 38 | 49 | 3 | 17 | 0 | 130 |
-| last720d | 2025-01-10 | 38 | 49 | 3 | 17 | 0 | 135 |
+| 30d | 2026-12-02 | 3 | 5 | 3 | 1 | 0 | 9 |
+| last60d | 2026-11-02 | 5 | 28 | 3 | 2 | 0 | 24 |
+| 90d | 2026-10-03 | 7 | 29 | 3 | 3 | 0 | 37 |
+| last180d | 2026-07-05 | 20 | 42 | 3 | 8 | 0 | 79 |
+| 360d | 2026-01-06 | 38 | 49 | 3 | 17 | 0 | 130 |
+| last720d | 2025-01-11 | 38 | 49 | 3 | 17 | 0 | 135 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for syswatch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:43:59Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:03:53Z._
